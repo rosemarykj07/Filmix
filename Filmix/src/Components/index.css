@@ -1,0 +1,102 @@
+body{
+    background-color: rgb(29, 26, 26);
+    /* margin: 0; */
+}
+#navbar {
+    width: 100%;
+    height: 80px;
+    background-color: rgb(25, 25, 23);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+.hd{
+    font-size: 70px;
+    text-decoration: none;
+    font-weight: 200;
+    font-family: Algerian;
+    color: orange;
+}
+.li {
+    font-size: 20px;
+    text-decoration: none;
+    margin-left: 15px;
+    font-family: serif;
+    color: orange;
+}
+.txt {
+    width: 500px;
+    height: 50px;
+    padding: 0 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-top: 40px;
+    margin-left: 500px;
+    position: relative;
+    top: -20px;   
+}
+.about{
+    margin-top:2px;
+    width:700px;
+    height: 500px;
+    background-color: rgb(29, 26, 26);
+    color:white;
+}
+.welcome{
+    font-size: 80px;
+    color: orange;
+}
+.content{
+    margin-top: 2px;
+}
+#card-container {
+    padding: 20px;
+    background-color: rgb(52, 52, 51);
+}
+
+.card-row {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.card {
+    width: 250px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.card img{
+    width: 90%;
+    height:250px;
+    margin-left:10px;
+    margin-top:5px;
+}
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  width: 45px;
+  height: 45px;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: orange;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+/* Hover effect like modern UI */
+.social-icons a:hover {
+  background-color: white;
+  color: black;
+}
